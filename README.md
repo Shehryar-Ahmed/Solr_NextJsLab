@@ -5,15 +5,13 @@ This repository contains:
 - Solr dataset and ingestion scripts
 - Query and feature demonstration commands
 - Next.js web search UI integrated with Solr
-- A report template you can paste into Word
-
+  
 ## Project Structure
 
 - `data/research_articles.json` - sample dataset (research articles)
 - `solr/commands.ps1` - Solr setup, indexing, and query commands
 - `solr/schema_notes.md` - schema and indexing strategy notes
 - `web/` - Next.js application (search UI)
-- `report/Lab_Report_Template.md` - full report with screenshot placeholders
 
 ## Quick Run
 
